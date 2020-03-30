@@ -23,3 +23,5 @@ import signatureanalyzer as sa
 
 sa.ardnmf?
 ```
+
+_One note: each of the individual helpers for each input type, `sa.run_maf`, `sa.run_spectra`, `sa.run_matrix` calls `sa.ardnmf`. Thus the ardf-nmf kwargs are passed to `sa.ardnmf` with the default values specified._
