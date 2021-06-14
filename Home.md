@@ -1,4 +1,4 @@
-Welcome to the getzlab-SignatureAnalyzer wiki!
+### Welcome to the getzlab-SignatureAnalyzer wiki!
 
 Please find descriptions on how to use this method on different data modalities (expression data, mutational data).
 
