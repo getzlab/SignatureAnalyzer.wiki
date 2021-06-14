@@ -1,3 +1,3 @@
-061420 Updates
+#### 061420 Updates
 
-* Renaming command line arg `cosmic` to `references`
+* Renaming command line arg `cosmic` to `reference`
