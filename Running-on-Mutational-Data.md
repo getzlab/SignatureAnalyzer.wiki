@@ -37,9 +37,18 @@ Signature Analyzer supports encoding of:
 * Composite Signatures (1536 SBS: `pcawg_COMPOSITE`, 96 SBS: `pcawg_COMPOSITE96`)
 * SBS + ID Signatures (1536 SBS: `pcawg_SBS_ID`, 96 SBS: `pcawg_SBS96_ID`)
 
+#### POLE/POLE-exo* + MSI Signatures
+Signature Analyzer supports encoding of:
+* 1536 Single Base Substitution + Indel\* Signatures 
+* 96 Single Base Substitution + Indels\* Signatures
+
+\*Indel Features: INS1, … , INS>=4, DEL1, … , DEL>=4
+
 Use:
 ```{bash}
---reference {cosmic2,cosmic3,cosmic3_exome,cosmic3_DBS,cosmic3_ID,cosmic3_TSB,pcawg_SBS,pcawg_COMPOSITE,pcawg_COMPOSITE96,pcawg_SBS_ID,pcawg_SBS96_ID}
+--reference {cosmic2,cosmic3,cosmic3_exome,cosmic3_DBS,cosmic3_ID,cosmic3_TSB,
+             pcawg_SBS,pcawg_COMPOSITE,pcawg_COMPOSITE96,pcawg_SBS_ID,pcawg_SBS96_ID,
+             pole_msi,pole_msi96}
 ```
 
 ---
