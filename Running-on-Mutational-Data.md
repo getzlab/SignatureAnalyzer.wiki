@@ -48,7 +48,7 @@ Use:
 ```{bash}
 --reference {cosmic2,cosmic3,cosmic3_exome,cosmic3_DBS,cosmic3_ID,cosmic3_TSB,
              pcawg_SBS,pcawg_COMPOSITE,pcawg_COMPOSITE96,pcawg_SBS_ID,pcawg_SBS96_ID,
-             pole_msi,pole_msi96}
+             polymerase_msi,polymerase_msi96}
 ```
 
 ---
