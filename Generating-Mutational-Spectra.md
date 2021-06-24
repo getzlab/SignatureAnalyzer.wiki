@@ -257,3 +257,28 @@ print(spectra_id.head().iloc[:,:5])
 | Cdel3            |          2 |          2 |          2 |          9 |          0 |
 | Cdel4            |          0 |          0 |          0 |          3 |          0 |
 | ...              |          0 |          0 |          1 |          3 |          0 |
+
+---
+
+#### POLE/POLD-exo* + MSI 1536 SBS + ID spectra
+* This encodes the 1536-base + 8-base context
+* REQUIRES a 2-bit human genome build
+* Either SBS form should work (Arrow vs Word)
+
+```
+_,spectra_id = sa.spectra.get_spectra_from_maf(maf_df, reference='polymerase_msi', hgfile='hg19.2bit')
+
+print(spectra_id.head().iloc[:,:5])
+```
+
+| context.pcawg   |   sample_0 |   sample_1 |   sample_2 |   sample_3 |   sample_4 |
+|:-----------------|-----------:|-----------:|-----------:|-----------:|-----------:|
+| AA[T>A]AA        |          0 |          1 |          3 |          1 |          0 |
+| AA[T>A]AC        |          0 |          4 |          3 |          6 |          0 |
+| AA[T>A]AG        |          2 |          2 |          2 |          9 |          0 |
+| AA[T>A]AT        |          0 |          0 |          0 |          3 |          0 |
+| ...              |          0 |          0 |          1 |          3 |          0 |
+| INS4             |          0 |          1 |          3 |          1 |          0 |
+| DEL1             |          0 |          4 |          3 |          6 |          0 |
+| DEL3             |          2 |          2 |          2 |          9 |          0 |
+| DEL4             |          0 |          0 |          0 |          3 |          0 |
