@@ -10,5 +10,6 @@
   * `pcawg_SBS`: 1536 SBS; Compares to PCAWG reference (without DBS or ID portion) and COSMIC3 SBS reference
   * `polymerase_msi`: 1536 SBS + 8 ID; Compares to Polymerase + MSI reference
   * `polymerase_msi96`: 96 SBS + 8 ID; Compares to Polymerase + MSI reference (adjusted SBS portion)
+* Updated COSMIC3 signatures to v3.2 (Latest March 2021 version)
 * Supervised NMF
 * Cross-validation
