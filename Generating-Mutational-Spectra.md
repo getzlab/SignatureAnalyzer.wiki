@@ -125,7 +125,7 @@ print(spectra_id.head().iloc[:,:5])
 * REQUIRES a 2-bit human genome build
 
 ```
-_,spectra_sbs = sa.spectra.get_spectra_from_maf(maf_df, reference='cosmic3_exome', hgfile='hg19.2bit')
+_,spectra_sbs = sa.spectra.get_spectra_from_maf(maf_df, reference='pcawg_SBS', hgfile='hg19.2bit')
 
 print(spectra_sbs.head().iloc[:,:5])
 ```
