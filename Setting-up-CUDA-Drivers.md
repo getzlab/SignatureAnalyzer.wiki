@@ -43,7 +43,7 @@ If you have a GPU attached to your VM or your machine and this runs properly, yo
 
 
 ## OLD
-'''
+```
 # If sudo apt-get -y install cuda does not work (Unable to find cuda)
 sudo apt-key del 7fa2af80
 wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu1804/x86_64/cuda-keyring_1.0-1_all.deb
@@ -51,4 +51,4 @@ sudo dpkg -i cuda-keyring_1.0-1_all.deb
 sudo sed -i '/developer\.download\.nvidia\.com\/compute\/cuda\/repos/d' /etc/apt/sources.list
 sudo rm /etc/apt/sources.d/cuda*.list
 sudo apt-get -y install cuda # Note: If you get the error "The following packages have unmet dependencies: (...) E: Unable to correct problems, you have held broken packages.", then you may need to specify the version of cuda you install (e.g. "sudo apt-get -y install cuda-10-1")
-'''
+```
